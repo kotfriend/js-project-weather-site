@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+</head>
+
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .app {
+    background: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  h2 {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  form {
+    display: flex;
+    gap: 8px;
+  }
+
+  input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+
+  input:focus {
+    outline: none;
+    border-color: #6c8cff;
+  }
+
+  button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #6c8cff;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  button:hover {
+    background: #5a76e5;
+  }
+
+  #cityList {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+
+  #cityList li {
+    padding: 8px 10px;
+    cursor: pointer;
+  }
+
+  #cityList li:hover {
+    background: #f0f3ff;
+  }
+
+  #result {
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  #result h3 {
+    margin-bottom: 8px;
+  }
+</style>
+
+<body>
+    
+  <div class="app">
+    <h2>🌤 Weather App</h2>
+
+    <form id="weatherForm">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Введи місто"
+        required
+        autocomplete="off"
+      >
+      <button type="submit">Дізнатись погоду</button>
+    </form>
+
+    <ul id="cityList"></ul>
+    <div id="result"></div>
+  </div>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
